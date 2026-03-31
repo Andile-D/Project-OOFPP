@@ -1,35 +1,34 @@
-# Welcome screen
-""" First time login or sign up """
-login = yes or no
-
-== Y
-    login(str) = recall_account
-    print(login_account)
-    
-    if login == N
-    signup
+# My OOFP project
 
 
-""" Yes or no
+This project does...(fill in)
+
+## Project overview
 
 
+start writing here
 
-account_name = str
-account_name()
-input_account_name()
-
-# Select Category
+## Installation
 
 
+""" shell
+pip install -r requirements.txt
+"""
 
-# Habit
+## User-guide
 
 
+Start
 
-# Register
+"""shell
+python main.py
+"""
+
+and follow the instructions on the screen.
+
+## Tests
 
 
-# This would be under analysis 
-
-greetAccount(account_name)
-print("Hello " + "account_name " + " your weekly progress ") # add a plus and how do we put a graph here?
+''' shell
+pytest .
+'''
