@@ -9,6 +9,9 @@ start writing here
 pip install -r requirements.txt
 """
 
+## Features
+put something here
+
 ## User-guide
 Start
 
@@ -18,7 +21,6 @@ python main.py
 
 and follow the instructions on the screen.
 
-## How to run the app
 ## Have example usage
 
 ## Tests
