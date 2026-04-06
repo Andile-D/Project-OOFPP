@@ -1,23 +1,15 @@
-# My OOFP project
-
-
+# Object-Orientated and Functional Programming (OOFP) project
 This project does...(fill in)
 
 ## Project overview
-
-
 start writing here
 
 ## Installation
-
-
 """ shell
 pip install -r requirements.txt
 """
 
 ## User-guide
-
-
 Start
 
 """shell
