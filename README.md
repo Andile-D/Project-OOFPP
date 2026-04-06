@@ -1,7 +1,7 @@
 # Object-Orientated and Functional Programming (OOFP) project
 This project uses python language, creating a object-orientated project.
 
-Note: This project work on python 3, have this installed prior reviewing
+Prerequisite: Use Python 3 or higher
 
 ## Project overview
 start writing here
