@@ -28,7 +28,7 @@ class Habits:
       
     def edit(self, desc):
         self.desc = desc
-        print(f"new desc: {self.desc}")
+        print(f"new desc: {self.desc}") # see if you can't add 'habit' to be edited here too
       
 check_list = []
 
