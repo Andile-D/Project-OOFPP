@@ -45,7 +45,11 @@ def track():
 #code for storing the users complete/incomplete habits
 
 #code for rewards for the complete items
-import 
+import rewards, random
+
+reward = random.choice(rewards.voucher_list)
+
+print(f"Congradulations!!! redeem your voucher now {reward}")
 
 #getting users habit(item)
 def get_item():
