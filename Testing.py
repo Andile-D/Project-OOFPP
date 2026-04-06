@@ -32,7 +32,7 @@ class Habits:
       
 check_list = []
 
-#track (tracks habits)
+#analysis (tracks habits)
 def track():
     for i in check_list:
         print(i.category)
@@ -42,7 +42,11 @@ def track():
         if i.complete == False:
             print("incomplete")
 
-#getting users check item
+#code for storing the users complete/incomplete habits
+
+#code for rewards for the complete items
+
+#getting users habit(item)
 def get_item():
     if check_list == []:
         return None
