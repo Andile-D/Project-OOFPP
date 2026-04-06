@@ -1,4 +1,9 @@
-"""Welcome screen""" #Login or Signup
+"""
+Welcome screen, 
+
+Login or Signup
+
+""" 
 
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
 user_option = input()
@@ -9,8 +14,12 @@ else:
   print("Enter email address")
 print("Error") # Fix more of this error stuff get it refined, to print only when it should
 
-"""Pick or customize category"""
-# Below are the dafault colours with the default categories.
+"""
+Pick or customize category
+
+Below are the dafault colours with the default categories.
+"""
+
 
 task_1 = {"Category": "Self-care", "Colour":"Red", "Habit":"Drink 2L of water", "Frequency":"Daily"}
 task_2 = {"Category": "Health", "Colour":"Pink", "Habit":"20min walk", "Frequency":"Weekly"} 
@@ -24,20 +33,32 @@ print(habits)
 #aim for a cleaner print-out of these habits i.e. without the characters.
 #create default option for picking the customized category with a customized colour
 
-"""List all habits"""
+"""
+List all habits
+
+"""
 
 habit = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
 for tasks in habit:
   print(tasks)
 
-""" Habits list by periodicity """
-#printing weekly habits only
+""" 
+Habits list by periodicity 
+
+printing weekly habits only
+
+"""
+
 for task in habits:
   if task["Frequency"] == "Weekly":
     print(task)
 
-"""Longest streak for one habit"""
-# Using sample data of habit, 'Make someone smile'\ task_4
+"""
+Longest streak for one habit
+
+Using sample data of habit, 'Make someone smile'\ task_4
+
+"""
 
 week_one = 4
 week_two = 5
@@ -48,9 +69,17 @@ week_four = 7
 
 print("The longest streak here is: " + "value")
 
-""" Longest streak overall """
-# For purposes of this example sample data will be used, the data will be from pre-defined inputs.
-""" Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks """
+""" 
+Longest streak overall 
+For purposes of this example sample data will be used, the data will be from pre-defined inputs.
+
+"""
+
+
+""" 
+Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks 
+
+"""
 
 #Drink 2L of water sample data
 # append the streaks inside
