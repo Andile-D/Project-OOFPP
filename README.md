@@ -1,5 +1,5 @@
 # Object-Orientated and Functional Programming (OOFP) project
-This project does...(fill in)
+This project uses python language, creating a object-orientated project
 
 ## Project overview
 start writing here
