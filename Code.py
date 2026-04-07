@@ -71,9 +71,16 @@ week_four = 7
 import matplotlib.pyplot as plot
 import sample
 
-#bar, plot, xlabel, ylabel, title, show
+sample_data = list(sample.sample_data.keys()) # this is the key/the week
+sample_value = list(sample.sample_data.values()) # these are the gathered corresponding data
 
-plot.bar() #change the graph to the type we actually want
+plot.bar(sample_data, sample_value) #change the graph to the type we actually want
+
+plot.xlabel("Frequency")
+plot.ylabel("Activity")
+plot.title("Habit sample data")
+
+plot.show()
 
 # Option 2
 week_one = 4
