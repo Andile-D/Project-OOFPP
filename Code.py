@@ -76,8 +76,8 @@ sample_value = list(sample.sample_data.values()) # these are the gathered corres
 
 plot.bar(sample_data, sample_value) #change the graph to the type we actually want
 
-plot.xlabel("Frequency")
-plot.ylabel("Activity")
+g.gca().add_artist(doughnut("Frequency")
+plot.legend(bbox_to_anchor =(-0.4, 1.1), fontsize = 10)
 plot.title("Habit sample data")
 
 plot.show()
