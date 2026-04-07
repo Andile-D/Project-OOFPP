@@ -1,10 +1,10 @@
 # Object-Orientated and Functional Programming (OOFP) project
-This project uses python language, creating a object-orientated project.
+This project uses python language, to create a habit-tracking app.
 
 Prerequisite: Use Python 3 or higher
 
 ## Project overview
-start writing here
+This project uses Object-orientated and functional programming. The habits are tracked for four weeks. Analysis is provided for 
 
 ## Installation
 To install the app, use the following pip command:
@@ -14,7 +14,7 @@ pip install -r requirements.txt
 """
 
 ## Features
-put something here
+Features include analysis, 
 
 ## User-guide
 Start
