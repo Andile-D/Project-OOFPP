@@ -69,9 +69,11 @@ week_three = 6
 week_four = 7
 
 import matplotlib.pyplot as plot
-import sampledata
+import sample
 
 #bar, plot, xlabel, ylabel, title, show
+
+plot.bar() #change the graph to the type we actually want
 
 # Option 2
 week_one = 4
