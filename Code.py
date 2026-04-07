@@ -57,9 +57,23 @@ for task in habits:
 Longest streak for one habit
 
 Using sample data of habit, 'Make someone smile'\ task_4
+# thinking of using a graph to show this, the option 1 uses accumulated practical data and  shows it all on a graph
+# Option 2 just shows the values returned without a graph
 
 """
+#Option 1
 
+week_one = 4
+week_two = 5
+week_three = 6
+week_four = 7
+
+import matplotlib.pyplot as plot
+import sampledata
+
+#bar, plot, xlabel, ylabel, title, show
+
+# Option 2
 week_one = 4
 week_two = 5
 week_three = 6
