@@ -19,6 +19,12 @@ Add the frequency in the code below (the days\time functions)
 Add messages function and the messages
 """
 
+"""
+This is the welcome screen
+"""
+
+print("Login")
+
 class Habits:
     def __init__(self, category: str, habit: str, desc: str):
         self.check = False
