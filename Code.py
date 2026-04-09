@@ -43,10 +43,7 @@ for tasks in habit:
   print(tasks)
 
 """ 
-Habits list by periodicity 
-
-printing weekly habits only
-
+Habits list by periodicity (printing weekly habits only)
 """
 
 for task in habits:
@@ -71,14 +68,14 @@ week_four = 7
 import matplotlib.pyplot as plot
 import sample
 
-sample_data = list(sample.sample_data.keys()) # this is the key/the week
-sample_value = list(sample.sample_data.values()) # these are the gathered corresponding data
+time_span = list("One", "Two", "Three", "Four") # this is the key/the week
+sample_values = list(4,5,6,7) # these are the gathered corresponding data
 
-plot.bar(sample_data, sample_value) #change the graph to the type we actually want
+plot.bar(sample_values, time_span, width = 0.2),colour = '
 
-g.gca().add_artist(doughnut("Frequency")
-plot.legend(bbox_to_anchor =(-0.4, 1.1), fontsize = 10)
-plot.title("Habit sample data")
+plot.xlabel('Number of people')
+plot.ylabel('Week')
+plot.title('Making someone smile')
 
 plot.show()
 
