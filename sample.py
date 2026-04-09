@@ -1,11 +1,11 @@
 """
 Choose habit 'Make someone smile
-This is graphed sample data 
+Sample data for our graph
 """
 
 sample_data = {
-  "week one": 2,
-  "week two" : 3,
-  "week three" : 4,
-  "week four" : 5,
+  "week one": 5,
+  "week two" : 5,
+  "week three" : 6,
+  "week four" : 7,
 }
