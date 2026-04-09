@@ -23,8 +23,18 @@ Add messages function and the messages
 This is the welcome screen
 """
 
-print("Login")
+print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
+user_option = input()
+if user_option == "login":
+    print("Enter username")
+elif user_option == "signup":
+    print("Enter email address")
+else: 
+    print("Error") # Fix more of this error stuff get it refined, to print only when it should
 
+# do something that will store the information 
+
+#Puts in the habits and starts the 'check' function not just listing it
 class Habits:
     def __init__(self, category: str, habit: str, desc: str):
         self.check = False
