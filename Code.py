@@ -52,7 +52,7 @@ for task in habits:
 Longest streak for one habit
 
 Using sample data of habit, 'Make someone smile'/ task_4
-# Gathered sample data according to tests
+# Gathered sample data according to 'sample' file
 """
 
 week_one = 5
