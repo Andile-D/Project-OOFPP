@@ -16,7 +16,6 @@ print("Error") # Fix more of this error stuff get it refined, to print only when
 
 """
 Pick or customize category
-
 Below are the dafault colours with the default categories.
 """
 
@@ -35,7 +34,6 @@ print(habits)
 
 """
 List all habits
-
 """
 
 habit = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
@@ -54,10 +52,9 @@ for task in habits:
 Longest streak for one habit
 
 Using sample data of habit, 'Make someone smile'/ task_4
-# shows the values returned on graph
+# Gathered sample data according to tests
 """
 
-# Gathered sample data according to 'sample' file
 week_one = 5
 week_two = 5
 week_three = 6
@@ -84,40 +81,109 @@ print("The longest streak for this habit is: " + "value")
 
 """ 
 Longest streak overall 
-For purposes of this example sample data will be used, the data will be from pre-defined inputs.
-
+Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks 
 """
-# Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks 
 
-#Drink 2L of water sample data/ task_1
-# append the streaks inside
+# 'Drink 2L of water sample data' / task_1
 
-week_one = 2
-week_two = 3
-week_three = 4 
-week_four = 5
+# method that will use input data
+print("Week one progress:")
+week_one = int (input())
+if int(week_one) < 7:
+  print("That's all we're done")
+  print(week_one)
+print("That's a week down!")
 
-def streak(week_one, week_two, week_three, week_four):
-#define the week numbers since its predifined data.
-    overall_streak = week_one + week_two + week_three + week_four
-  #do the number comparison or a return value
-    print("The longest streak in task 1 is" + ":" +)
+print("Week two progress:")
+week_two = int (input())
+if int(week_two) < 7:
+  print("That's all we're done")
+  print(week_two)
+print("That's another week down!")
 
-"""Add a 'reset' option here for the weeks to work below"""
+print("Week three progress:")
+week_three = int (input())
+if int(week_three) < 7:
+  print("That's all we're done")
+  print(week_three)
+print("Almost there!")
 
-#Make someone smile sample
-task_4 
+print("Week four progress:")
+week_four = int (input())
+if int(week_four) < 7:
+  print("That's all we're done")
+  print(week_four)
+print("We're done!")
 
-week_one = 4
-week_two = 5
-week_three = 6
-week_four = 7
+days = [week_one, week_two, week_three, week_four]
+frequency = iter(days)
+print(next(days))
+print(next(days))
+print(next(days))
+print(next(days))
 
-def streak(week_one, week_two, week_three, week_four):
-#define the week numbers since its predifined data.
-    overall_streak = week_one + week_two + week_three + week_four
-  #do the number comparison or a return value
-    print("The longest streak in task 4 is" + ":" +)
+water_streak = [for n in days if n < 7]
+print("This is the longest streak here " + water_streak)
 
-#combine the overall data 
-print("The longest streak overall is" + ":" +)
+# 'Make someone smile'/ task_4
+
+print("Week one progress:")
+w_one = int (input())
+if int(w_one) < 7:
+  print("That's all we're done")
+  print(w_one)
+print("That's a week down!")
+
+print("Week two progress:")
+w_two = int (input())
+if int(w_two) < 7:
+  print("That's all we're done")
+  print(w_two)
+print("That's another week down!")
+
+print("Week three progress:")
+w_three = int (input())
+if int(w_three) < 7:
+  print("That's all we're done")
+  print(w_three)
+print("Almost there!")
+
+print("Week four progress:")
+w_four = int (input())
+if int(w_four) < 7:
+  print("That's all we're done")
+  print(w_four)
+print("We're done!")
+
+day = [w_one, w_two, w_three, w_four]
+frequencys = iter(day)
+print(next(day))
+print(next(day))
+print(next(day))
+print(next(day))
+
+smile_streak = [for n in day if n < 7]
+print("This is the longest streak here " + smile_streak)
+
+#compare streaks iterators
+for progress in days:
+  if progress < 7:
+    print(progress)
+
+print("longest water streak") 
+
+for progres in day:
+  if progres < 7:
+    print(progres)
+
+print("longest smile streak")
+
+max_streak = 28 #the largest a streak can be for over 4 weeks
+while True:
+  user_max_streak = int(input("Whats your longest streak?"))
+if user_max_streak <= max_streak:
+    print("This is the longest streak overall")
+    break
+else:
+  print("You broke your streak!")
+print("You'll do better next time")
