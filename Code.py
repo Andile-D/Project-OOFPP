@@ -53,14 +53,12 @@ for task in habits:
 """
 Longest streak for one habit
 
-Using sample data of habit, 'Make someone smile'\ task_4
-# thinking of using a graph to show this, the option 1 uses accumulated practical data and  shows it all on a graph
-# Option 2 just shows the values returned without a graph
-
+Using sample data of habit, 'Make someone smile'/ task_4
+# shows the values returned on graph
 """
-#Option 1
 
-week_one = 4
+# Gathered sample data according to 'sample' file
+week_one = 5
 week_two = 5
 week_three = 6
 week_four = 7
@@ -69,9 +67,11 @@ import matplotlib.pyplot as plot
 import sample
 
 time_span = list("One", "Two", "Three", "Four") # this is the key/the week
-sample_values = list(4,5,6,7) # these are the gathered corresponding data
+sample_values = list(5,5,6,7) # these are the gathered corresponding data
+height = 0.2
+colour = 'yellow'
 
-plot.bar(sample_values, time_span, width = 0.2),colour = '
+plot.barh(sample_values, time_span, height = height, colour = colour)
 
 plot.xlabel('Number of people')
 plot.ylabel('Week')
@@ -79,31 +79,18 @@ plot.title('Making someone smile')
 
 plot.show()
 
-# Option 2
-week_one = 4
-week_two = 5
-week_three = 6
-week_four = 7
-
-#use return function, as for longest number there then print that out. 
-
-print("The longest streak here is: " + "value")
+value = week_four  
+print("The longest streak for this habit is: " + "value")
 
 """ 
 Longest streak overall 
 For purposes of this example sample data will be used, the data will be from pre-defined inputs.
 
 """
+# Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks 
 
-
-""" 
-Habits for sample are 'Make someone smile' and 'Drink 2L of water' only, analysed daily(7 days) over 4 weeks 
-
-"""
-
-#Drink 2L of water sample data
+#Drink 2L of water sample data/ task_1
 # append the streaks inside
-task_1
 
 week_one = 2
 week_two = 3
