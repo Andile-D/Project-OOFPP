@@ -11,37 +11,53 @@ print("Error") # Fix more of this error stuff get it refined, to print only when
 
 
 # Step 2:  Pick or customize category (Adjust code to be neater)
-
-task_1 = {"Category": "Self-care", "Colour":"Red", "Habit":"Drink 2L of water", "Frequency":"Daily"}
-task_2 = {"Category": "Health", "Colour":"Pink", "Habit":"20min walk", "Frequency":"Weekly"} 
-task_3 = {"Category": "Educational", "Colour":"Purple", "Habit":"Learn something new", "Frequency":"Weekly"}
-task_4 = {"Category": "Social", "Colour":"Yellow", "Habit":"Make someone smile", "Frequency":"Daily"}
-task_5 = {"Category": "Recreational", "Colour":"Blue", "Habit":"Read 2 pages", "Frequency":"Daily"}
-
-habits = [task_1, task_2, task_3, task_4, task_5]
-print(habits)
-
+# Note for default have it at just the categories, not the full selection.
+print("Choose a default category create your own") 
+categories = ["Self-care", "Health", "Educational", "Social", "Recreational"]
+user_category = input()
+if user_category != categories 
+    append(user_category (input())
+# user_category = cat_1 (store the input in x)
+           
 
 # Step 3: List all habits
 
 # (Should choose a habit too)
-
+print("Choose a habit: ")
 habit = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
 for tasks in habit:
   print(tasks)
-
+print("or add your own")
+user_habit = input()
+# user_habit = hab_1 (store the input in x)
 
 # Step 4: Select Frequency
 
-print("Choose your frequency")
-
+print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
+user_frequency = input()
+# user_frequency = f_1 (store the input in x)
 
 # Step 5: Choose time
-
-# user must 'int (input())'
-
+print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
+user_time = int(input())
+# user_time = t_1 (store the input in x)
 
 # Step 6: Check-off habit
+
+# print all the data stored in x from above here.
+"""
+# These are the defaults.
+#task_1 = {"Category": "Self-care", "Colour":"Red", "Habit":"Drink 2L of water", "Frequency":"Daily"}
+#task_2 = {"Category": "Social", "Colour":"Yellow", "Habit":"Make someone smile", "Frequency":"Daily"}
+#task_3 = {"Category": "Educational", "Colour":"Purple", "Habit":"Learn something new", "Frequency":"Weekly"}
+#task_4 = {"Category": "Health", "Colour":"Pink", "Habit":"20min walk", "Frequency":"Weekly"}
+#task_5 = {"Category": "Recreational", "Colour":"Blue", "Habit":"Read 2 pages", "Frequency":"Daily"}
+
+#habits = [task_1, task_2, task_3, task_4, task_5]
+#print(habits)
+"""
+
+task_1 = {"Category": cat_1, "Habit": hab_1, "Frequency": f_1, "Time": t_1}
 
 # 'Drink 2L of water sample data' / task_1
 # method that will use input data
@@ -83,7 +99,7 @@ print(next(days))
 water_streak = [for n in days if n < 7]
 print("This is the longest streak here " + water_streak)
 
-# 'Make someone smile'/ task_4
+# 'Make someone smile'/ task_2
 
 print("Week one progress:")
 w_one = int (input())
