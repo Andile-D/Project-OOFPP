@@ -1,4 +1,64 @@
-# Step 1: Sign up/ Login
+
+#getting players check item                 #name ~ category, desc ~ habit
+def get_item():
+    if check_list == []:
+        return None
+    print("choose an item:")
+  user_input = input("")
+  for item in check_list:
+      print(f"{item.name}")
+  user_input = input("which item?")
+  for item in check_list:
+      if user_input == item.name:
+          return item
+      get_item()
+
+#add
+def add():
+    name = input("name: ")
+    desc = input("desc: ")
+    check_list.append(Check(name, desc))
+    
+#remove (change 'remove' name to 'delete'
+def remove():
+    item = get_item()
+    check_list.remove(item)
+
+#check
+def check():
+    item = get_item()
+    item.check = True
+
+"""
+The function below runs through all the above functions
+
+"""
+
+def main():
+    print("This is the checklist!")
+    print("What command:")
+    print("add, remove, check")
+    i = input() 
+
+    if i == "add":
+        add()
+    elif i == "remove":
+        remove()
+    elif i == "check":
+        check()
+-------------------------------------------------
+class Habits:
+    def __init__(self, category, habit):
+        self.check = False
+        self.category = category
+        self.habit = habit
+      
+    def edit(self, habit):
+        self.habit = habit
+      
+check_list = []
+
+# Step 1: Sign up/ Login (Moved to the bottom)
 
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
 user_option = input()
@@ -188,9 +248,48 @@ plot.show()
 
 
 # Step 8: Reward (add meat to code)
-
+def reward():
+    name = my_user(0)
+    desc = input("desc: ") # here check the streaks do a less than function 
+    check_list.append(Check(name, desc)) #rather import the rewards as a file for neater code
 reward_voucher = [
 "385682931",
 "256789101",
 "108910256",
 ]
+
+"""
+This is the menu
+"""
+
+def menu():
+    print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
+    user_option = input()
+    if user_option == "login":
+          print("Enter username")
+              option = input()
+    else:
+      user_option == "signup";
+    print("Enter email address")
+        user = input()
+print("You're in") 
+
+# stores user information 
+user == option
+my_user = [option, user]
+
+print("Menu:")
+print("add, remove, check, habit list, review, reward")
+    action = input() 
+    if action == "add":
+        add()
+    elif action == "remove":
+        remove()
+    elif action == "check":
+        check()
+    elif action == "habit_list"
+        habit_list()
+    elif action == "review"
+        review()
+    elif action == "reward"
+        reward()
