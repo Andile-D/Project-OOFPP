@@ -1,8 +1,5 @@
 """
-Welcome screen, 
-
-Login or Signup
-
+Welcome screen, Login or Signup
 """ 
 
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
