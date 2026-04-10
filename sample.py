@@ -74,7 +74,7 @@ def get_task():
           return task
       get_task()
 
-# Step 1: Sign up/ Login (Moved to the bottom)
+# Sign up/ Login (Moved to the bottom)
 
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
 user_option = input()
@@ -86,7 +86,7 @@ else:
 print("Error") # Fix more of this error stuff get it refined, to print only when it should
 
 
-# Step 2:  Pick or customize category (Adjust code to be neater)
+# Pick or customize category (Adjust code to be neater)
 # Note default categories
 
 def category():
@@ -97,7 +97,7 @@ def category():
     habit_list.append(Check (input())
            
 
-# Step 3: List all habits
+# List all habits
 def habit():
      habits = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
      print("Choose a habit: ")
@@ -106,7 +106,7 @@ def habit():
     habit_list.append(Check (input())
 # user_habit = hab_1 (store the input in x)
 
-# Step 4: Select Frequency
+# Select Frequency
 def frequency():
     frequencies = ["Weekly", "Daily"]
     print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
@@ -114,7 +114,7 @@ def frequency():
     habit_list.append(Check (input())
 # user_frequency = f_1 (store the input in x)
 
-# Step 5: Choose time
+# Choose time
 def hour():
     user_time = int(input())
     # see if you need to have a print statement here
@@ -127,12 +127,7 @@ def check():
     task = get_task()
     task.check = True
 
-
-# Step 7: Analyse
-
-
-
-# Step 8: Reward (add meat to code)
+# Reward (add meat to code)
 def reward():
     name = my_user(0)
     streak = user_max_streak input() # here check the streaks do a less than function 
