@@ -104,3 +104,26 @@ if user_max_streak <= max_streak:
 else:
   print("You broke your streak!")
 print("You'll do better next time")
+
+# Step 7:
+Using sample data of habit, 'Make someone smile'/ task_4
+# week_one = 5
+# week_two = 5
+# week_three = 6
+# week_four = 7
+
+import matplotlib.pyplot as plot
+import sample
+
+time_span = list("One", "Two", "Three", "Four") # this is the key/the week
+sample_values = list(5,5,6,7) # these are the gathered corresponding data
+height = 0.2
+colour = 'yellow'
+
+plot.barh(sample_values, time_span, height = height, colour = colour)
+
+plot.xlabel('Number of people')
+plot.ylabel('Week')
+plot.title('Making someone smile')
+
+plot.show()
