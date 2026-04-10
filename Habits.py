@@ -75,3 +75,6 @@ def main():
         remove()
     elif i == "check":
         check()
+
+---------------
+def habit(task_1, task_2, task_3):
