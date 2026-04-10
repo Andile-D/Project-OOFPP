@@ -4,4 +4,7 @@ The vouchers are redeemable after successful streaks.
 # Make vouchers stop after 3 takes.
 """
 def voucher():
-reward_voucher = {"385682931", "256789101", "108910256"}
+reward_1 = {"Store 1":"385682931"}
+reward_2 = {"Store 2":"256789101"}
+reward_3 = {"Store 3": "108910256"}
+reward_voucher = [reward_1, reward_2, reward_3]
