@@ -53,8 +53,8 @@ class Habits:
         self.category = category
         self.habit = habit
       
-    def edit(self, habit):
-        self.habit = habit
+        def edit(self, habit):
+            self.habit = habit
       
 check_list = []
 
@@ -221,6 +221,7 @@ if user_max_streak <= max_streak:
 else:
   print("You broke your streak!")
 print("You'll do better next time")
+#have a code name for the users max max streak
 
 # Step 7: Analyse
 
@@ -250,13 +251,8 @@ plot.show()
 # Step 8: Reward (add meat to code)
 def reward():
     name = my_user(0)
-    desc = input("desc: ") # here check the streaks do a less than function 
+    streak = user_max_streak input() # here check the streaks do a less than function 
     check_list.append(Check(name, desc)) #rather import the rewards as a file for neater code
-reward_voucher = [
-"385682931",
-"256789101",
-"108910256",
-]
 
 """
 This is the menu
