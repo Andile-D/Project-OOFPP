@@ -18,9 +18,9 @@ Below are the dafault colours with the default categories.
 
 
 task_1 = {"Category": "Self-care", "Colour":"Red", "Habit":"Drink 2L of water", "Frequency":"Daily"}
-task_2 = {"Category": "Health", "Colour":"Pink", "Habit":"20min walk", "Frequency":"Weekly"} 
+task_2 = {"Category": "Social", "Colour":"Yellow", "Habit":"Make someone smile", "Frequency":"Daily"}
 task_3 = {"Category": "Educational", "Colour":"Purple", "Habit":"Learn something new", "Frequency":"Weekly"}
-task_4 = {"Category": "Social", "Colour":"Yellow", "Habit":"Make someone smile", "Frequency":"Daily"}
+task_4 = {"Category": "Health", "Colour":"Pink", "Habit":"20min walk", "Frequency":"Weekly"}
 task_5 = {"Category": "Recreational", "Colour":"Blue", "Habit":"Read 2 pages", "Frequency":"Daily"}
 
 habits = [task_1, task_2, task_3, task_4, task_5]
@@ -48,7 +48,7 @@ for task in habits:
 """
 Longest streak for one habit
 
-Using sample data of habit, 'Make someone smile'/ task_4
+Using sample data of habit, 'Make someone smile'/ task_2
 # Gathered sample data according to 'sample' file
 """
 
@@ -122,7 +122,7 @@ print(next(days))
 water_streak = [for n in days if n < 7]
 print("This is the longest streak here " + water_streak)
 
-# 'Make someone smile'/ task_4
+# 'Make someone smile'/ task_2
 
 print("Week one progress:")
 w_one = int (input())
