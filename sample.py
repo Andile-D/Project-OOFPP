@@ -1,8 +1,3 @@
-"""
-Choose habit 'Make someone smile' task_4
-Sample data for our graph
-"""
-
 # Step 1: Sign up/ Login
 
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
