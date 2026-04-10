@@ -1,14 +1,14 @@
 
-#getting players check item                 #name ~ category, desc ~ habit
+#getting players check item                 #name ~ category, desc ~ habit, item ~ task, check_list ~ habit_list
 def get_item():
-    if check_list == []:
+    if habit_list == []:
         return None
     print("choose an item:")
   user_input = input("")
-  for item in check_list:
+  for item in habit_list:
       print(f"{item.name}")
   user_input = input("which item?")
-  for item in check_list:
+  for item in habit_list:
       if user_input == item.name:
           return item
       get_item()
@@ -17,12 +17,12 @@ def get_item():
 def add():
     name = input("name: ")
     desc = input("desc: ")
-    check_list.append(Check(name, desc))
+    habit_list.append(Check(name, desc))
     
 #remove (change 'remove' name to 'delete'
 def remove():
     item = get_item()
-    check_list.remove(item)
+    habit_list.remove(item)
 
 #check
 def check():
@@ -47,6 +47,8 @@ def main():
     elif i == "check":
         check()
 -------------------------------------------------
+# Stores the habits, will make the list
+
 class Habits:
     def __init__(self, category, habit):
         self.check = False
@@ -56,7 +58,7 @@ class Habits:
         def edit(self, habit):
             self.habit = habit
       
-check_list = []
+habit_list = []
 
 # Step 1: Sign up/ Login (Moved to the bottom)
 
@@ -71,35 +73,38 @@ print("Error") # Fix more of this error stuff get it refined, to print only when
 
 
 # Step 2:  Pick or customize category (Adjust code to be neater)
-# Note for default have it at just the categories, not the full selection.
-print("Choose a default category create your own") 
-categories = ["Self-care", "Health", "Educational", "Social", "Recreational"]
-user_category = input()
-if user_category != categories 
-    append(user_category (input())
-# user_category = cat_1 (store the input in x)
+# Note default categories
+
+def category():
+    categories = ["Self-care", "Health", "Educational", "Social", "Recreational"] # Show printed defaults
+    print("Choose a default category or Create your own:") 
+    user_category = input()
+    if user_category != categories 
+    habit_list.append(Check (input())
            
 
 # Step 3: List all habits
-
-# (Should choose a habit too)
-print("Choose a habit: ")
-habit = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
-for tasks in habit:
-  print(tasks)
-print("or add your own")
-user_habit = input()
+def habit():
+     habits = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
+     print("Choose a habit: ")
+     user_habit = input()
+    if user_habit != habits
+    habit_list.append(Check (input())
 # user_habit = hab_1 (store the input in x)
 
 # Step 4: Select Frequency
-
-print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
-user_frequency = input()
+def frequency():
+    frequencies = ["Weekly", "Daily"]
+    print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
+    user_frequency = input()
+    habit_list.append(Check (input())
 # user_frequency = f_1 (store the input in x)
 
 # Step 5: Choose time
+def hour():
+    user_time = int(input())
+    # see if you need to have a print statement here
 print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
-user_time = int(input())
 # user_time = t_1 (store the input in x)
 
 # Step 6: Check-off habit
@@ -116,7 +121,12 @@ user_time = int(input())
 #habits = [task_1, task_2, task_3, task_4, task_5]
 #print(habits)
 """
+# Option 2
+def check():
+    task = get_task()
+    task.check = True
 
+# Option 1
 task_1 = {"Category": cat_1, "Habit": hab_1, "Frequency": f_1, "Time": t_1}
 
 # 'Drink 2L of water sample data' / task_1
