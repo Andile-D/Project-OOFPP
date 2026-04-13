@@ -1,5 +1,5 @@
 import unittest # keep this
-import habits
+import prototype
 
 class TestHabits(unittest.TestCase):
 
