@@ -19,7 +19,7 @@ def add():
     desc = input("desc: ")
     habit_list.append(Check(name, desc))
     
-#remove (change 'remove' name to 'delete'
+#remove
 def remove():
     item = get_item()
     habit_list.remove(item)
@@ -68,41 +68,37 @@ import sample
 
 # Weekly graph
 time_span = list("One", "Two", "Three", "Four") # this is the week key
-sample_values = list() # these are the gathered corresponding data
+sample_values = list_1() # these are the gathered corresponding data
+habit_1 = weekly_habit
 height = 0.2
 colour = 'green'
 
 plot.barh(sample_values, time_span, height = height, colour = colour)
 
-plot.xlabel('Number of people')
+plot.xlabel(habit_1)
 plot.ylabel('Week')
-plot.title('Making someone smile')
+plot.title('This is your progress')
 
 plot.show()
 
-value = week_four  
-print("The longest streak for this habit is: " + "value")
 
 # Daily graph
 import matplotlib.pyplot as plot
 import sample
 
-# Weekly graph
-time_span = list("One", "Two", "Three", "Four") # this is the week key
-sample_values = list(5,5,6,7) # these are the gathered corresponding data
+time_span = list("One", "Two", "Three", "Four", "Five", "Six", "Seven") # this is the daily key
+sample_values = list_2() # must be 'daily' the gathered corresponding data
+habit_2 = daily_habit
 height = 0.2
-colour = 'yellow'
+colour = 'orange'
 
 plot.barh(sample_values, time_span, height = height, colour = colour)
 
-plot.xlabel('Number of people')
-plot.ylabel('Week')
-plot.title('Making someone smile')
+plot.xlabel(habit_2) #habit needs to be specific to daily and weekly so not everything is pulled
+plot.ylabel('Daily')
+plot.title('This is your progress')
 
 plot.show()
-
-value = week_four  
-print("The longest streak for this habit is: " + "value")
 
 
 # Link/plot results to the graph some how.
@@ -152,7 +148,8 @@ def frequency():
     
 user_frequency = input()
 habits_list.append(Check (input())
-
+weekly = habit_1 = weekly_habit
+daily = habit_2 = daily_habit
                   
 # Choose time
 def hour():  # Does this need to be a function?
@@ -164,6 +161,22 @@ habits_list.append(Check (input())
 """
 Combine category and habits under 'add' unify the results
 """
+# Data combined 
+def add():
+    category = input("category: ")
+    habit = input("habit: ")
+    frequency = input("frequency: ")
+    hour = input("hour: ")
+habits_list.append(Check(category, habit))
+
+# habit list
+def habit_list():
+    print(habits_list)
+
+#remove
+def remove():
+    task = get_task()
+    habits_list.remove(task)
 
 # Check-off habit
 def check():
