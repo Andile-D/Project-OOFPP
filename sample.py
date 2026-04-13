@@ -60,13 +60,15 @@ class Habits:
       
 habit_list = []
 
-# Analyse (getting users check task)
+# Analyse (getting users check task)         
+
+# Link/plot results to the graph some how.
 def get_task():
     if habit_list == []:
         return None
     print("choose a task:")
   user_input = input("")
-  for item in habit_list:
+  for task in habit_list:
       print(f"{task.category}")
   user_input = input("which task?")
   for task in habit_list:
