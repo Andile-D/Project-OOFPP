@@ -142,7 +142,14 @@ def reward():
     
     # streak = user_max_streak input() # here check the streaks do a less than function 
     check_list.append(Check(category, habit)) #rather import the rewards as a file for neater code
-print(
+print("")
+
+# Option 1
+import random
+
+def reward():
+    vocuher = 0
+    win =
 
 """
 This is the menu
