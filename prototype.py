@@ -1,5 +1,5 @@
 
-#getting players check item                 #name ~ category, desc ~ habit, item ~ task, check_list ~ habit_list
+#getting players check item                 #name ~ category, desc ~ habit, item ~ task, check_list ~ habits_list
 def get_item():
     if habit_list == []:
         return None
@@ -62,11 +62,33 @@ habit_list = []
 
 # Analyse (getting users check task)        
 def review():
-    
+   
 import matplotlib.pyplot as plot
 import sample
 
-time_span = list("One", "Two", "Three", "Four") # this is the key/the week
+# Weekly graph
+time_span = list("One", "Two", "Three", "Four") # this is the week key
+sample_values = list() # these are the gathered corresponding data
+height = 0.2
+colour = 'green'
+
+plot.barh(sample_values, time_span, height = height, colour = colour)
+
+plot.xlabel('Number of people')
+plot.ylabel('Week')
+plot.title('Making someone smile')
+
+plot.show()
+
+value = week_four  
+print("The longest streak for this habit is: " + "value")
+
+# Daily graph
+import matplotlib.pyplot as plot
+import sample
+
+# Weekly graph
+time_span = list("One", "Two", "Three", "Four") # this is the week key
 sample_values = list(5,5,6,7) # these are the gathered corresponding data
 height = 0.2
 colour = 'yellow'
@@ -81,6 +103,7 @@ plot.show()
 
 value = week_four  
 print("The longest streak for this habit is: " + "value")
+
 
 # Link/plot results to the graph some how.
 def habit_list():
