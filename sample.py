@@ -76,8 +76,8 @@ def get_task():
           return task
       get_task()
 
-# Sign up/ Login (Moved to the bottom)
 
+# Sign up/ Login (Moved to the bottom)
 print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
 user_option = input()
 if user_option == "login":
@@ -88,13 +88,13 @@ else:
 print("Error") # Fix more of this error stuff get it refined, to print only when it should
 
 
-# Pick or customize category (Adjust code to be neater)
-# Note default categories
-
+# Pick or customize category
 def category():
-    categories = ["Self-care", "Health", "Educational", "Social", "Recreational"] # Show printed defaults
-    print("Choose a default category or Create your own:") 
-    user_category = input()
+    categories = ["Self-care", "Health", "Educational", "Social", "Recreational"]
+    print("Choose a default category or Create your own: ")
+
+print(categories)
+user_category = input()
     if user_category != categories 
     habit_list.append(Check (input())
            
@@ -102,38 +102,47 @@ def category():
 # List all habits
 def habit():
      habits = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
-     print("Choose a habit: ")
-     user_habit = input()
+     print("Choose a habit or Create your own: ")
+
+print(habits)
+user_habit = input()
     if user_habit != habits
     habit_list.append(Check (input())
-# user_habit = hab_1 (store the input in x)
 
+                      
 # Select Frequency
 def frequency():
-    frequencies = ["Weekly", "Daily"]
     print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
-    user_frequency = input()
-    habit_list.append(Check (input())
-# user_frequency = f_1 (store the input in x)
+    
+user_frequency = input()
+habit_list.append(Check (input())
 
+                  
 # Choose time
-def hour():
-    user_time = int(input())
-    # see if you need to have a print statement here
-print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
-# user_time = t_1 (store the input in x)
+def hour():  # Does this need to be a function?
+    print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
 
-# Step 6: Check-off habit
+user_time = int(input())
+habit_list.append(Check (input())
 
+
+# Check-off habit
 def check():
     task = get_task()
     task.check = True
 
 # Reward (add meat to code)
 def reward():
-    name = my_user(0)
-    streak = user_max_streak input() # here check the streaks do a less than function 
-    check_list.append(Check(name, desc)) #rather import the rewards as a file for neater code
+    name = my_user()
+    daily_streak = 28
+    weekly_streak = 4
+    if streak = daily_streak 
+    print("Congratulations! Redeem you voucher now" + voucher)
+    weekly_streak 
+    
+    # streak = user_max_streak input() # here check the streaks do a less than function 
+    check_list.append(Check(category, habit)) #rather import the rewards as a file for neater code
+print(
 
 """
 This is the menu
