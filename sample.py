@@ -131,25 +131,24 @@ def check():
     task = get_task()
     task.check = True
 
-# Reward (add meat to code)
-def reward():
-    name = my_user()
-    daily_streak = 28
-    weekly_streak = 4
-    if streak = daily_streak 
-    print("Congratulations! Redeem you voucher now" + voucher)
-    weekly_streak 
-    
-    # streak = user_max_streak input() # here check the streaks do a less than function 
-    check_list.append(Check(category, habit)) #rather import the rewards as a file for neater code
-print("")
+# Reward
 
-# Option 1
-import random
+def reward():          # see if this needs to be a function
+    import random
+    reward_voucher = ["Store A":"385682931", "Store B":"256789101", "Store C": "108910256"]
+    print(random.choice(reward_voucher)
+    print("Congratulations! you completed your streak " + reward_voucher) 
+   
+while reward_voucher == 0:
+    daily_streak = 28, weekly_streak = 4
+    if daily_streak = 28 and weekly_streak = 4:
+        rewards(reward_voucher)
+        break
+    else:
+    print("You broke your streak, you'll do better next time.")
+    check_list.append(Check(category, habit))
 
-def reward():
-    vocuher = 0
-    win =
+# streak = user_max_streak input() # here check the streaks do a less than function 
 
 """
 This is the menu
