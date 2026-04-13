@@ -3,10 +3,10 @@ This file will be a user guide
 storing the file to json
 """
 
-# Option 1
+# Option 2 # Reading Json file
 import json
 
-with open("testing.py", "r") as json_file:
-    app = json_file.read()
-    print(app)
-data = json.loads(app)
+with open("Test.json", "r") as json_file:
+    app = json.load(json_file)
+
+print(Test)
