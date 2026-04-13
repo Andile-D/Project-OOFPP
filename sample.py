@@ -60,33 +60,29 @@ class Habits:
       
 habit_list = []
 
-# Analyse (getting users check task)         
+# Analyse (getting users check task)        
+def review():
+    
+    
 
 # Link/plot results to the graph some how.
-def get_task():
-    if habit_list == []:
+def habit_list():
+    if habits_list == []:
         return None
     print("choose a task:")
   user_input = input("")
-  for task in habit_list:
+  for task in habits_list:
       print(f"{task.category}")
   user_input = input("which task?")
-  for task in habit_list:
+  for task in habits_list:
       if user_input == task.category:
           return task
       get_task()
 
 
-# Sign up/ Login (Moved to the bottom)
-print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
-user_option = input()
-if user_option == "login":
-  print("Enter username")
-else:
-  user_option == "signup";
-  print("Enter email address")
-print("Error") # Fix more of this error stuff get it refined, to print only when it should
-
+"""
+Sign up/ Login (Moved to the bottom)
+"""
 
 # Pick or customize category
 def category():
@@ -96,7 +92,7 @@ def category():
 print(categories)
 user_category = input()
     if user_category != categories 
-    habit_list.append(Check (input())
+    habits_list.append(Check (input())
            
 
 # List all habits
@@ -107,7 +103,7 @@ def habit():
 print(habits)
 user_habit = input()
     if user_habit != habits
-    habit_list.append(Check (input())
+    habits_list.append(Check (input())
 
                       
 # Select Frequency
@@ -115,7 +111,7 @@ def frequency():
     print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
     
 user_frequency = input()
-habit_list.append(Check (input())
+habits_list.append(Check (input())
 
                   
 # Choose time
@@ -123,8 +119,11 @@ def hour():  # Does this need to be a function?
     print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
 
 user_time = int(input())
-habit_list.append(Check (input())
+habits_list.append(Check (input())
 
+"""
+Combine category and habits under 'add' unify the results
+"""
 
 # Check-off habit
 def check():
@@ -146,7 +145,7 @@ while reward_voucher == 0:
         break
     else:
     print("You broke your streak, you'll do better next time.")
-    check_list.append(Check(category, habit))
+    habits_list.append(Check(category, habit))
 
 # streak = user_max_streak input() # here check the streaks do a less than function 
 
@@ -160,16 +159,15 @@ def menu():
     if user_option == "login":
           print("Enter username")
               option = input()
-    else:
-      user_option == "signup";
-    print("Enter email address")
-        user = input()
-print("You're in") 
 
-# stores user information 
-user == option
-my_user = [option, user]
+    elif user_option == "signup":
+        print("Enter username")
+        user = input() 
 
+user == option  # stores user information 
+my_user = [user]
+
+# Menu page
 print("Menu:")
 print("add, remove, check, habit list, review, reward")
     action = input() 
