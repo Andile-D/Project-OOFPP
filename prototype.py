@@ -1,5 +1,6 @@
-# Stores the habits, will make the list
+print('Imported my_module...')
 
+# Stores the habits, will make the list
 class Habits:
     def __init__(self, category, habit): # self may just be the first argument and nothing else. you can edit and change it
         self.check = False
