@@ -7,13 +7,13 @@ class Habits:
         self.category = category
         self.habit = habit
       
-        def edit(self, habit):
+        def edit(self, habit): # do something about this, either remove it.
             self.habit = habit
       
 habit_list = []
 
 # Analyse (getting users check task)        
-def review():
+def review(self, ):
    
 import matplotlib.pyplot as plot
 import sample
@@ -54,7 +54,7 @@ plot.show()
 
 
 # Link/plot results to the graph some how.
-def habit_list():
+def habit_list(self, ):
     if habits_list == []:
         return None
     print("choose a task:")
@@ -73,7 +73,7 @@ Sign up/ Login (Moved to the bottom)
 """
 
 # Pick or customize category
-def category():
+def category(self, ):
     categories = ["Self-care", "Health", "Educational", "Social", "Recreational"]
     print("Choose a default category or Create your own: ")
 
@@ -84,7 +84,7 @@ user_category = input()
            
 
 # List all habits
-def habit():
+def habit(self, ):
      habits = ["Drink 2L of water", "Read 2 pages", "Make someone smile", "Learn something new", "20min walk"]
      print("Choose a habit or Create your own: ")
 
@@ -95,49 +95,61 @@ user_habit = input()
 
                       
 # Select Frequency
-def frequency():
-    print("Choose your frequency: Enter 'Weekly' for weekly or 'Daily' for daily")
-    
+class Regularity:                 
+    def choose_your_frequency(self):
+        print("Enter 'Weekly' for weekly or 'Daily' for daily" + self.occurence)
+
+reg = Regularity()
+reg.occurence = input()
+
 user_frequency = input()
 habits_list.append(Check (input())
+""""  
+# See if there's still relevance for this
 weekly = habit_1 = weekly_habit
 daily = habit_2 = daily_habit
+"""
                   
 # Choose time
-def hour():  # Does this need to be a function?
-    print("Choose your time: 'Note' if 9am enter 9 if 9pm enter 21, enter just the number")
+class Time:
+    def hour(self):  # Does this need to be a function?
+        print("Choose your time: " + self.number)
+        print("Note: If 9am enter 9 if 9pm enter 21, enter just the number")
 
-user_time = int(input())
-habits_list.append(Check (input())
+num = Time()
+num.number = int(input())
+habits_list.append(Check (input()))
 
 """
 Combine category and habits under 'add' unify the results
 """
 # Data combined 
-def add():
-    category = input("category: ")
-    habit = input("habit: ")
-    frequency = input("frequency: ")
-    hour = input("hour: ")
-habits_list.append(Check(category, habit))
+class This:
+    def add(self, category, habit, frequency, hour):
+        category = input("category: ")
+        habit = input("habit: ")
+        frequency = input("frequency: ")
+        hour = input("hour: ")
+        
+habits_list.append(Check(category, habit, frequency, hour))
 
 # habit list
-def habit_list():
+def habit_list(self, ):
     print(habits_list)
 
 #remove
-def remove():
+def remove(self, ):
     task = get_task()
     habits_list.remove(task)
 
 # Check-off habit
-def check():
+def check(self, ):
     task = get_task()
     task.check = True
 
 # Reward
 
-def reward():          # see if this needs to be a function
+def reward(self, ):          # see if this needs to be a function
     import random
     reward_voucher = ["Store A":"385682931", "Store B":"256789101", "Store C": "108910256"]
     print(random.choice(reward_voucher)
@@ -157,17 +169,17 @@ while reward_voucher == 0:
 """
 This is the menu
 """
+class Enter:
+    def menu(self):
+        print("Login or Signup? Enter 'login' for Login and 'signup' for Signup." + self.name)
+        user_option = input()
+            if user_option == "login":
+              print("Enter username")
+                  option = input()
 
-def menu():
-    print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
-    user_option = input()
-    if user_option == "login":
-          print("Enter username")
-              option = input()
-
-    elif user_option == "signup":
-        print("Enter username")
-        user = input() 
+            elif user_option == "signup":
+                print("Enter username")
+                    user = input() 
 
 user == option  # stores user information 
 my_user = [user]
