@@ -1,4 +1,4 @@
-print('Imported my_module...')
+print('Imported prototype...')
 
 # Stores the habits, will make the list
 class Habits:
