@@ -3,4 +3,5 @@ from prototype import *
 
 class TestHabits(unittest.TestCase):
 
-  def test_category():      # specify which function you want to test
+  def test_category(self):      # specify which function you want to test
+    isinstance()
