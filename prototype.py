@@ -79,7 +79,7 @@ def category():
 print(categories)
 user_category = input()
     if user_category != categories 
-    habits_list.append(Check (input())
+    habits_list.append(Check (input()))
            
 
 # List all habits
