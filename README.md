@@ -27,16 +27,9 @@ Start
 python main.py
 """
 
-and follow the instructions on the screen.
-
-## Have example usage
+and follow the instructions on the screen. OR
 (paste link to diagram)
 
-## Tests
 
-
-''' shell
-pytest .
-'''
-
-(paste unitest link here)
+## License
+This project is under the MIT license.
