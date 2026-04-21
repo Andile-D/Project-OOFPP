@@ -27,8 +27,7 @@ Start
 python main.py
 """
 
-and follow the instructions on the screen. OR
-(paste link to diagram)
+and follow the instructions on the screen.
 
 
 ## License
