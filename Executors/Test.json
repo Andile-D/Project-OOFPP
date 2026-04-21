@@ -1,3 +1,4 @@
+# Option 1 (had.py at the end)
 """
 This file will be a user guide
 storing the file to json
@@ -10,3 +11,5 @@ with open("Test.json", "r") as json_file:
     app = json.load(json_file)
 
 print(Test)
+
+# Option 2
