@@ -1,90 +1,121 @@
-# Option 1
-task_1 = {"Category": cat_1, "Habit": hab_1, "Frequency": f_1, "Time": t_1}
-
-# 'Drink 2L of water sample data' / task_1
-# method that will use input data
+"""
+Daily tracking demo
+#Takes the daily progress over the 4 weeks
+"""
 print("Week one progress:")
 week_one = int (input())
 if int(week_one) < 7:
-  print("That's all we're done")
-  print(week_one)
-print("That's a week down!")
+    print(week_one)
+else:
+    print("That's a week down!")
 
 print("Week two progress:")
 week_two = int (input())
-if int(week_two) < 7:
-  print("That's all we're done")
-  print(week_two)
-print("That's another week down!")
+if int(week_two) < 7:      
+    print(week_two)
+else:
+    print("That's another week down!")
 
 print("Week three progress:")
 week_three = int (input())
 if int(week_three) < 7:
-  print("That's all we're done")
   print(week_three)
-print("Almost there!")
+else:
+    print("Almost there!")
 
 print("Week four progress:")
 week_four = int (input())
 if int(week_four) < 7:
-  print("That's all we're done")
   print(week_four)
-print("We're done!")
+else:
+    print("We're done!")
 
 days = [week_one, week_two, week_three, week_four]
-frequency = iter(days)
-print(next(days))
-print(next(days))
-print(next(days))
-print(next(days))
+frequency = [week_one + week_two + week_three + week_four]
+ 
+print(days)
+print(frequency) #See if we can't show frequency as a %
+streak = frequency
+week = 28
 
-water_streak = [for n in days if n < 7]
-print("This is the longest streak here " + water_streak)
-
-# 'Make someone smile'/ task_2
+"""
+Weekly over the 4 weeks
+"""
 
 print("Week one progress:")
-w_one = int (input())
-if int(w_one) < 7:
-  print("That's all we're done")
-  print(w_one)
-print("That's a week down!")
+wek_one = int (input())
+if int(wek_one) < 2 == 1:
+    print("Jotting this") # this line does nothing
+elif int(wek_one) >= 2:
+    print("error, enter number either '0' or '1'")
+    wek_one = int(input())
+else: #int(wek_one) == 0
 
-print("Week two progress:")
-w_two = int (input())
-if int(w_two) < 7:
-  print("That's all we're done")
-  print(w_two)
-print("That's another week down!")
+
+    print("Week two progress:")
+wek_two = int (input())
+if int(wek_two) < 2 == 1:
+    print("Jotting this") # this line does nothing
+elif int(wek_two) >= 2:
+    print("error, enter number either '0' or '1'")
+    wek_two = int(input())
+else: #int(wek_two) == 0
+    print(wek_two)
 
 print("Week three progress:")
-w_three = int (input())
-if int(w_three) < 7:
-  print("That's all we're done")
-  print(w_three)
-print("Almost there!")
+wek_three = int (input())
+if int(wek_three) < 2 == 1:
+    print("Jotting this") # this line does nothing
+elif int(wek_three) >= 2:
+    print("error, enter number either '0' or '1'")
+    wek_three = int(input())
+else: #int(wek_three) == 0
+    print(wek_three)
 
 print("Week four progress:")
-w_four = int (input())
-if int(w_four) < 7:
-  print("That's all we're done")
-  print(w_four)
-print("We're done!")
+wek_four = int (input())
+if int(wek_four) < 2 == 1:
+    print("Jotting this") # this line does nothing
+elif int(wek_four) >= 2:
+    print("error, enter number either '0' or '1'")
+    wek_four = int(input())
+else: #int(wek_four) == 0
+    print(wek_four)
 
-day = [w_one, w_two, w_three, w_four]
-frequencys = iter(day)
-print(next(day))
-print(next(day))
-print(next(day))
-print(next(day))
 
-smile_streak = [for n in day if n < 7]
-print("This is the longest streak here " + smile_streak)
+day = [wek_one, wek_two, wek_three, wek_four]
+rate = [wek_one + wek_two + wek_three + wek_four]
 
-#compare streaks iterators
+print(day)
+print(rate) #See if we can't show frequency as a %
+streaks = rate
+wek = 4
+
+for w in rate:
+    if w > 5:
+        print("You did it!")
+else:
+    print("This is our streak.")
+
+for w in rate:
+    if w < 4:
+        print("Impossible, error")
+else:
+    print("This is our streak over 4 weeks")
+
+
+#compares streaks 
+"""
+Daily streaks over 4 weeks
+"""
 for progress in days:
   if progress < 7:
     print(progress)
+
+"""
+Weekly streaks over 4 weeks
+"""
+
 
 print("longest water streak") 
 
