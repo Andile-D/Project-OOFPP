@@ -108,52 +108,56 @@ else:
 """
 Daily streaks over 4 weeks
 """
-for progress in days:
-  if progress < 7:
-    print(progress)
+# did not debug
+for streeks in frequency:
+  if streeks == 28:
+    print(streeks)
 
 """
 Weekly streaks over 4 weeks
 """
+# did not debug
+for strek in rate:
+  if strek == 7:
+    print(strek)
 
-
-print("longest water streak") 
-
-for progres in day:
-  if progres < 7:
-    print(progres)
-
-print("longest smile streak")
-
-max_streak = 28 #the largest a streak can be for over 4 weeks
-while True:
-  user_max_streak = int(input("Whats your longest streak?"))
-if user_max_streak <= max_streak:
-    print("This is the longest streak overall")
-    break
-else:
-  print("You broke your streak!")
-print("You'll do better next time")
-
-# Step 7:
-Using sample data of habit, 'Make someone smile'/ task_4
-# week_one = 5
-# week_two = 5
-# week_three = 6
-# week_four = 7
+"""
+The graph for weekly habits
+"""
 
 import matplotlib.pyplot as plot
 import sample
 
 time_span = list("One", "Two", "Three", "Four") # this is the key/the week
-sample_values = list(5,5,6,7) # these are the gathered corresponding data
+sample_values = list() # put the correct values name and the values inside
 height = 0.2
 colour = 'yellow'
 
 plot.barh(sample_values, time_span, height = height, colour = colour)
 
-plot.xlabel('Number of people')
+plot.xlabel('Number of people') # see if this is right
 plot.ylabel('Week')
-plot.title('Making someone smile')
+plot.title('Making someone smile') # the habit name needs to default here
+
+plot.show()
+
+"""
+The graph for daily habits
+"""
+# see if this will come out right
+
+import matplotlib.pyplot as plot
+import sample # needs to import the data 
+
+time_span = list("One", "Two", "Three", "Four", "Five", "Six", "Seven") # this is the key/the week
+sample_values = list() # put the correct values name and the values inside
+height = 0.2
+colour = 'green'
+
+plot.barh(sample_values, time_span, height = height, colour = colour)
+
+plot.xlabel('Number of people') # see if this is right
+plot.ylabel('Daily')
+plot.title('Making someone smile') # the habit name needs to default here
 
 plot.show()
