@@ -1,4 +1,3 @@
-# Dump
 # Option 1
 task_1 = {"Category": cat_1, "Habit": hab_1, "Frequency": f_1, "Time": t_1}
 
