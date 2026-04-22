@@ -1,4 +1,4 @@
-# use this as a sample content... could this combine it all
+# use this as a sample content...
 
 class Habits:
     def __init__(self, name, desc):
