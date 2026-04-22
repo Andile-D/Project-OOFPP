@@ -27,25 +27,41 @@ print("Login or Signup? Enter 'login' for Login and 'signup' for Signup.")
 user_option = input()
 if user_option == "login":
     print("Enter username")
+    user_info = input()
 elif user_option == "signup":
     print("Enter email address")
-else: 
-    print("Error") # Fix more of this error stuff get it refined, to print only when it should
+    user_info = input()
+else:
+    print("Error,Enter 'login' for Login and 'signup' for Signup. Only lowercase, no numbers or characters.")
+    user_option = input()
 
-# do something that will store the information 
+user_option = "login","signup"
+user = user_info
+while False:
+    user_option = input()
+if user_option == user_option:
+   print("Welcome " + user)
+else:
+    print("Enter valid option")
+    user_info = input()
+try: user_info = "User"
+finally: print("Let's begin!...")
 
-#Puts in the habits and starts the 'check' function not just listing it
+"""
+Puts in the habits and starts the 'check' function not just listing it
+"""
+
 class Habits:
     def __init__(self, category: str, habit: str, desc: str):
         self.check = False
         self.category = category
         self.habit = habit
         self.desc = desc
-      
+
     def edit(self, desc):
         self.desc = desc
         print(f"new desc: {self.desc}") # see if you can't add 'habit' to be edited here too
-      
+
 check_list = []
 
 #analysis (tracks habits)
@@ -65,21 +81,22 @@ import rewards, random
 
 reward = random.choice(rewards.voucher_list)
 
-print(f"Congradulations!!! redeem your voucher now {reward}")
+print(f"Congratulations!!! redeem your voucher now {reward}")
 
 #getting users habit(item)
 def get_item():
     if check_list == []:
         return None
     print("choose an item:")
-  user_input = input("")
-  for item in check_list:
-      print(f"{item.category}")
-  user_input = input("which item?")
-  for item in check_list:
+user_input = input("")
+for item in check_list:
+    print(f"{item.category}")
+user_input = input("which item?")
+for item in check_list:
       if user_input == item.category:
-          return item
-      get_item()
+          item
+get_item()
+
 
 #add
 def add():
@@ -87,7 +104,7 @@ def add():
     habit = input("habit: ")
     desc = input("desc: ")
     check_list.append(Check(category, habit, desc))
-    
+
 #delete
 def delete():
     item = get_item()
@@ -116,7 +133,7 @@ def main():
     print("Creating a habit!")
     print("Edit your habit:")
     print("add, delete, complete")
-    i = input() 
+    i = input()
 
     if i == "add":
         add()
@@ -133,7 +150,7 @@ def main():
 
 main()
 
-""" 
+"""
 The messages section
 """
 # fill in your code here
