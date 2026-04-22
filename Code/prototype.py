@@ -1,5 +1,6 @@
-print('Imported prototype...')
-
+"""
+Needs to orchestrate user inputs
+"""
 # Stores the habits, will make the list
 class Habits:
     def __init__(self, category, habit): # self may just be the first argument and nothing else. you can edit and change it
