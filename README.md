@@ -1,1 +1,1 @@
-Please move to the 'Test' branch to access the project.
+Please move to the 'Test' branch, under this main branch to access the project.
