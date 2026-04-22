@@ -1,3 +1,5 @@
+# May resemble prototype.py in Code
+
 """
 Welcome screen, Login or Signup
 """ 
