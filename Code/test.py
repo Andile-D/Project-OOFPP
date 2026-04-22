@@ -1,22 +1,5 @@
-#class Habits:
-  #def __in
+# use this as a sample content... could this combine it all
 
-#class Habits:
-
-   # def __init__(self, category: str, habit: str):
-        #self.category = health
-        #self.habit = walk
-        #self.streak = 0
-
-    #def streaks(self):
-        #self.streak += 1
-
-   # def reset(self):
-   #     self.streak = 0
-    
-   # def __str__(self):
-    #    return f"{self.category}: {self.streak}"
-# use this as a sample content...
 class Habits:
     def __init__(self, name, desc):
         self.check = False
