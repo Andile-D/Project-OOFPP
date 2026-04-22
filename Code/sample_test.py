@@ -1,3 +1,7 @@
+"""
+It's an executed 'prototype.py' file
+"""
+
 # use this as a sample content...combine with UnitTest.py (as start)
 
 class Habits:
