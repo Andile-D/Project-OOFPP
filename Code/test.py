@@ -16,7 +16,7 @@
     
    # def __str__(self):
     #    return f"{self.category}: {self.streak}"
-
+# use this as a sample content...
 class Habits:
     def __init__(self, name, desc):
         self.check = False
