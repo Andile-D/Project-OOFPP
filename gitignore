@@ -6,3 +6,8 @@ Welcome screen
 """
 Code is meant to pickup lowercase 'signup' and 'login', for the username/user info. Anything outside of this will result in an error message and be defaulted to our default username.
 If the user enters an invalid option i.e. doesn't enter 'login' or 'signup' in the first prompt, they will automatically fall under the default name 'User', regardless. 
+
+"""
+Analysis
+"""
+After error, it stores the number. If more than 8, prints it out anyway.
