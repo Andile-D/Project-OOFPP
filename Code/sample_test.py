@@ -1,4 +1,4 @@
-# use this as a sample content...
+# use this as a sample content...combine with UnitTest.py (as start)
 
 class Habits:
     def __init__(self, name, desc):
