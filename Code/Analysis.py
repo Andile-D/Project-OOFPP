@@ -120,3 +120,7 @@ Weekly streaks over 4 weeks
 for strek in rate:
   if strek == 7:
     print(strek)
+
+"""
+Message respsonses
+"""
