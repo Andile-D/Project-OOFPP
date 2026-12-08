@@ -1,24 +1,3 @@
-#class Habits:
-
-   # def __init__(self, category: str, habit: str):
-        #self.category = health
-        #self.habit = walk
-        #self.streak = 0
-
-    #def streaks(self):
-        #self.streak += 1
-
-   # def reset(self):
-   #     self.streak = 0
-    
-   # def __str__(self):
-    #    return f"{self.category}: {self.streak}"
-
-"""
-Add the frequency in the code below (the days\time functions)
-Add messages function and the messages
-"""
-
 """
 This is the welcome screen
 """
@@ -46,6 +25,45 @@ else:
     user_info = input()
 try: user_info = "User"
 finally: print("Let's begin!...")
+
+"""
+Create habit
+"""
+
+class Habits:
+    def __init__(self.name, periodicity):
+       self.name = name
+       self.periodicity = [daily, weekly]
+       self.completed_date = []
+
+    def complete(self,date):
+       self.periodicity.append(date)
+
+walk = Habit("Walk", "daily")
+make_someone_smile = Habit("make someone smile", "weekly")
+new_habit = Habit.append()
+
+"""
+Select Category
+"""
+health = category("health")
+social = category("social")
+
+class category:
+    def__init__(self.title, new_category)
+    new_category = category.append() 
+
+category = category("health", "social")
+
+"""
+Track frequency
+"""
+walk.completed_dates.append("Monday")
+make_someone_smile.completed_dates.append("2026-04-13")
+   
+print(walk.completed_dates)
+print(make_someone_smile.completed_dates)
+
 
 """
 Puts in the habits and starts the 'check' function not just listing it
