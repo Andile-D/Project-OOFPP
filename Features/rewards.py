@@ -10,3 +10,10 @@ reward_3 = {"Store 3": "108910256"}
 def voucher():
     reward_voucher = [reward_1, reward_2, reward_3]
     return voucher
+
+#code for rewards for the complete items
+import rewards, random
+
+reward = random.choice(rewards.voucher_list)
+
+print(f"Congratulations!!! redeem your voucher now {reward}")
