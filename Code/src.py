@@ -64,28 +64,6 @@ make_someone_smile.completed_dates.append("2026-04-13")
 print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
 
-#add
-def add():
-    category = input("category: ")
-    habit = input("habit: ")
-    desc = input("desc: ")
-    check_list.append(Check(category, habit, desc))
-
-#delete
-def delete():
-    item = get_item()
-    check_list.delete(item)
-
-#complete
-def complete():
-    item = get_item()
-    item.complete = True
-
-def edit():
-    item = get_item()
-    inp = input("new desc:")
-    item.edit(inp)
-
 #menu
 def menu():
     print("This should be the menu") # possibly list other 'print' words below for the different menu options, each print with a different name then putting an input function, for the user to pick from those listed options
