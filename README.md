@@ -12,7 +12,7 @@ This project uses Object-orientated and functional programming. The habits are t
 
 ## Installation
 To install the app
-##### Prerequisites
+#### Prerequisites
 Python 3.10 or newer
 Git
 pip
@@ -42,14 +42,6 @@ python -m pip install -r requirements.txt
 Shell
 python main.py
 Follow the prompts displayed in the terminal.
-
-5. Exit the virtual environment
-Shell
-deactivate
-
-#### Clone the repository
-git clone https://github.com/Andile-D/Project-OOFPP.git
-cd Project-OOFPP
 
 ## User-guide
 Start
