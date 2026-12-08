@@ -58,8 +58,11 @@ category = category("health", "social")
 """
 Track frequency
 """
+def category(title, new_category):
+    new_category = category.append()
+
 walk.completed_dates.append("Monday")
 make_someone_smile.completed_dates.append("2026-04-13")
-   
+
 print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
