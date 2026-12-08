@@ -1,10 +1,9 @@
 # Puts in the habits and starts the 'check' function not just listing it
 class Habits:
-    def __init__(self, category, habit, desc):
+    def __init__(self, category, habit):
         self.check = False
         self.category = category
         self.habit = habit
-        self.desc = desc
 
     def edit(self, desc):
         self.desc = desc
@@ -52,6 +51,18 @@ for days in frequency:
   if days == 28:
     print(streaks)
 
+for frequency in days:
+    if frequency > 25:
+        print("You did it!")
+else:
+    print("This is our streak." + days)
+
+for frequency in days:
+    if frequency < 14:
+        print("Impossible, error")
+else:
+    print("This is our streak over 4 weeks" + days)
+    
 """
 Weekly over the 4 weeks
 """
@@ -122,13 +133,3 @@ Weekly streaks over 4 weeks
 for weeks in streak:
   if weeks == 7:
     print(streaks)
-
-class feedback:
-    def slackers():
-    print("You're almost there keep going")
-    
-    def success():
-    print("Congratulations!")
-
-    def attempt():
-    print("Wow! Better luck next time, you got this.")
