@@ -17,7 +17,8 @@ To install the app, use the following pip command:
 pip install -r requirements.txt
 """
 #### Clone the repository
-git clone https://github.com
+git clone https://github.com/Andile-D/Project-OOFPP.git
+cd Project-OOFPP
 
 ## User-guide
 Start
