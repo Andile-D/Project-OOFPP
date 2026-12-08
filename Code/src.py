@@ -63,38 +63,3 @@ make_someone_smile.completed_dates.append("2026-04-13")
    
 print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
-
-#menu
-def menu():
-    print("This should be the menu") # possibly list other 'print' words below for the different menu options, each print with a different name then putting an input function, for the user to pick from those listed options
-
-"""
-The function below runs through all the above functions
-
-"""
-
-def main():
-    print("Creating a habit!")
-    print("Edit your habit:")
-    print("add, delete, complete")
-    i = input()
-
-    if i == "add":
-        add()
-    elif i == "delete":
-        delete()
-    elif i == "complete":
-        complete()
-    elif i == "track":
-        track()
-    else:
-        menu()
-
-    main()
-
-main()
-
-"""
-The messages section
-"""
-# fill in your code here
