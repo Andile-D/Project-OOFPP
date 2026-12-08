@@ -133,3 +133,20 @@ Weekly streaks over 4 weeks
 for strek in rate:
   if strek == 7:
     print(strek)
+
+
+# For slackers
+def slackers():
+    print("You're almost there keep going")
+
+# For success
+def success():
+    print("Congratulations!")
+
+# For failed attempt/ not enough tries
+def attempt():
+    print("Wow! Better luck next time, you got this.")
+
+# For incomplete # see if we can actually code this in
+def incomplete():
+    print("Come on! You can do it")
