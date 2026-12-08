@@ -1,7 +1,7 @@
 # Puts in the habits and starts the 'check' function not just listing it
 
 class Habits:
-    def __init__(self, category: str, habit: str, desc: str):
+    def __init__(self, category, habit, desc):
         self.check = False
         self.category = category
         self.habit = habit
@@ -12,10 +12,6 @@ class Habits:
         print(f"new desc: {self.desc}") # see if you can't add 'habit' to be edited here too
 
 check_list = []
-
-"""
-The function below runs through all the above functions
-"""
 
 """
 Daily tracking demo
