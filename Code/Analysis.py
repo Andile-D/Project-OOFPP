@@ -17,6 +17,13 @@ class Habits:
 
 check_list = []
 
+#code for rewards for the complete items
+import rewards, random
+
+reward = random.choice(rewards.voucher_list)
+
+print(f"Congratulations!!! redeem your voucher now {reward}")
+
 """
 Daily tracking demo
 #Takes the daily progress over the 4 weeks
