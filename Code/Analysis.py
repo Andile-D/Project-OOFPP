@@ -24,6 +24,20 @@ reward = random.choice(rewards.voucher_list)
 
 print(f"Congratulations!!! redeem your voucher now {reward}")
 
+#getting users habit(item)
+def get_item():
+    if check_list == []:
+        return None
+    print("choose an item:")
+user_input = input("")
+for item in check_list:
+    print(f"{item.category}")
+user_input = input("which item?")
+for item in check_list:
+      if user_input == item.category:
+          item
+get_item()
+
 """
 Daily tracking demo
 #Takes the daily progress over the 4 weeks
