@@ -64,27 +64,6 @@ make_someone_smile.completed_dates.append("2026-04-13")
 print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
 
-
-
-#analysis (tracks habits)
-def track():
-    for i in check_list:
-        print(i.category)
-        print(i.habit)
-        if i.complete == True:
-            print("done")
-        if i.complete == False:
-            print("incomplete")
-
-#code for storing the users complete/incomplete habits
-
-#code for rewards for the complete items
-import rewards, random
-
-reward = random.choice(rewards.voucher_list)
-
-print(f"Congratulations!!! redeem your voucher now {reward}")
-
 #getting users habit(item)
 def get_item():
     if check_list == []:
