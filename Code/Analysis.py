@@ -13,9 +13,9 @@ class Habits:
 check_list = []
 
 """
-Daily tracking demo
-#Takes the daily progress over the 4 weeks
+Takes the daily progress over the 4 weeks
 """
+
 print("Week one progress:")
 week_one = int (input())
 if int(week_one) < 7:
@@ -47,62 +47,61 @@ else:
 days = [week_one + week_two + week_three + week_four]
  
 print(days)
-print(frequency) #%
-streak = frequency
-week = 28
+
+for days in frequency:
+  if days == 28:
+    print(streaks)
 
 """
 Weekly over the 4 weeks
 """
 
 print("Week one progress:")
-wek_one = int (input())
-if int(wek_one) < 2 == 1:
+week_1 = int (input())
+if int(week_1) < 2 == 1:
     print("Jotting this") # this line does nothing
-elif int(wek_one) >= 2:
+elif int(week_1) >= 2:
     print("error, enter number either '0' or '1'")
-    wek_one = int(input())
-else: #int(wek_one) == 0
+    week_1 = int(input())
+else: #int(week_1) == 0
 
 
 print("Week two progress:")
-wek_two = int (input())
-if int(wek_two) < 2 == 1:
+week_2 = int (input())
+if int(week_2) < 2 == 1:
     print("Jotting this") # this line does nothing
-elif int(wek_two) >= 2:
+elif int(week_2) >= 2:
     print("error, enter number either '0' or '1'")
-    wek_two = int(input())
-else: #int(wek_two) == 0
-    print(wek_two)
+    week_2 = int(input())
+else: #int(week_2) == 0
+    print(week_2)
 
 print("Week three progress:")
-wek_three = int (input())
-if int(wek_three) < 2 == 1:
+week_3 = int (input())
+if int(week_3) < 2 == 1:
     print("Jotting this") # this line does nothing
-elif int(wek_three) >= 2:
+elif int(week_3) >= 2:
     print("error, enter number either '0' or '1'")
-    wek_three = int(input())
-else: #int(wek_three) == 0
-    print(wek_three)
+    week_3 = int(input())
+else: #int(week_3) == 0
+    print(week_3)
 
 print("Week four progress:")
-wek_four = int (input())
-if int(wek_four) < 2 == 1:
+week_4 = int (input())
+if int(week_4) < 2 == 1:
     print("Jotting this") # this line does nothing
-elif int(wek_four) >= 2:
+elif int(week_4) >= 2:
     print("error, enter number either '0' or '1'")
-    wek_four = int(input())
-else: #int(wek_four) == 0
-    print(wek_four)
+    week_4 = int(input())
+else: #int(week_4) == 0
+    print(week_4)
 
 
-day = [wek_one, wek_two, wek_three, wek_four]
-rate = [wek_one + wek_two + wek_three + wek_four]
+weeks = [week_1 + week_2 + week_3 + week_4]
 
-print(day)
-print(rate) #See if we can't show frequency as a %
-streaks = rate
-wek = 4
+print(weeks)
+streaks = weeks
+weeks = 4
 
 for w in rate:
     if w > 5:
@@ -116,37 +115,20 @@ for w in rate:
 else:
     print("This is our streak over 4 weeks")
 
-
-#compares streaks 
-"""
-Daily streaks over 4 weeks
-"""
-# did not debug
-for streeks in frequency:
-  if streeks == 28:
-    print(streeks)
-
 """
 Weekly streaks over 4 weeks
 """
 # did not debug
-for strek in rate:
-  if strek == 7:
-    print(strek)
+for weeks in streak:
+  if weeks == 7:
+    print(streaks)
 
-
-# For slackers
-def slackers():
+class feedback:
+    def slackers():
     print("You're almost there keep going")
-
-# For success
-def success():
+    
+    def success():
     print("Congratulations!")
 
-# For failed attempt/ not enough tries
-def attempt():
+    def attempt():
     print("Wow! Better luck next time, you got this.")
-
-# For incomplete # see if we can actually code this in
-def incomplete():
-    print("Come on! You can do it")
