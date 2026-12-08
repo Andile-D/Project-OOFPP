@@ -1,7 +1,3 @@
-"""
-Added dump
-"""
-
 # Puts in the habits and starts the 'check' function not just listing it
 
 class Habits:
@@ -19,29 +15,7 @@ check_list = []
 
 """
 The function below runs through all the above functions
-
 """
-
-def main():
-    print("Creating a habit!")
-    print("Edit your habit:")
-    print("add, delete, complete")
-    i = input()
-
-    if i == "add":
-        add()
-    elif i == "delete":
-        delete()
-    elif i == "complete":
-        complete()
-    elif i == "track":
-        track()
-    else:
-        menu()
-
-    main()
-
-main()
 
 """
 Daily tracking demo
