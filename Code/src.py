@@ -65,22 +65,6 @@ print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
 
 
-"""
-Puts in the habits and starts the 'check' function not just listing it
-"""
-
-class Habits:
-    def __init__(self, category: str, habit: str, desc: str):
-        self.check = False
-        self.category = category
-        self.habit = habit
-        self.desc = desc
-
-    def edit(self, desc):
-        self.desc = desc
-        print(f"new desc: {self.desc}") # see if you can't add 'habit' to be edited here too
-
-check_list = []
 
 #analysis (tracks habits)
 def track():
