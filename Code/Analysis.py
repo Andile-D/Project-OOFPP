@@ -38,6 +38,28 @@ for item in check_list:
           item
 get_item()
 
+#add
+def add():
+    category = input("category: ")
+    habit = input("habit: ")
+    desc = input("desc: ")
+    check_list.append(Check(category, habit, desc))
+
+#delete
+def delete():
+    item = get_item()
+    check_list.delete(item)
+
+#complete
+def complete():
+    item = get_item()
+    item.complete = True
+
+def edit():
+    item = get_item()
+    inp = input("new desc:")
+    item.edit(inp)
+
 """
 Daily tracking demo
 #Takes the daily progress over the 4 weeks
