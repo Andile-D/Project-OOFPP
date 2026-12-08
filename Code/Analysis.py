@@ -1,5 +1,4 @@
 # Puts in the habits and starts the 'check' function not just listing it
-
 class Habits:
     def __init__(self, category, habit, desc):
         self.check = False
@@ -45,11 +44,10 @@ if int(week_four) < 7:
 else:
     print("We're done!")
 
-days = [week_one, week_two, week_three, week_four]
-frequency = [week_one + week_two + week_three + week_four]
+days = [week_one + week_two + week_three + week_four]
  
 print(days)
-print(frequency) #See if we can't show frequency as a %
+print(frequency) #%
 streak = frequency
 week = 28
 
@@ -67,7 +65,7 @@ elif int(wek_one) >= 2:
 else: #int(wek_one) == 0
 
 
-    print("Week two progress:")
+print("Week two progress:")
 wek_two = int (input())
 if int(wek_two) < 2 == 1:
     print("Jotting this") # this line does nothing
@@ -135,7 +133,3 @@ Weekly streaks over 4 weeks
 for strek in rate:
   if strek == 7:
     print(strek)
-
-"""
-Message respsonses
-"""
