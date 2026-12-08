@@ -44,14 +44,31 @@ python main.py
 Follow the prompts displayed in the terminal.
 
 ## User-guide
-Start
+### Start the app
 
-"""shell
+From the project directory, run:
+
+```shell
 python main.py
-"""
+```
 
-and follow the instructions on the screen.
+Follow the instructions shown in the terminal for a login/sign-up. Use the Menu options and prompts to manage your habits.
 
+### Create a habit
+
+Choose the option to create or add a habit, list it under a category of your choice. Give each habit a clear name and category so you can recognize it when reviewing your progress.
+
+### Edit a habit
+
+Choose the edit option and select the habit you want to change. Follow the prompts to update its details.
+
+### Delete a habit
+
+Choose the delete option and select the habit to remove. Check that you have selected the right habit before removing.
+
+### Review your progress
+
+Choose the progress-analysis option to view information about your tracked habits. Habits are tracked overall for a four-week period.
 
 ## License
 This project is under the MIT license.
