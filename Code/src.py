@@ -64,21 +64,6 @@ make_someone_smile.completed_dates.append("2026-04-13")
 print(walk.completed_dates)
 print(make_someone_smile.completed_dates)
 
-#getting users habit(item)
-def get_item():
-    if check_list == []:
-        return None
-    print("choose an item:")
-user_input = input("")
-for item in check_list:
-    print(f"{item.category}")
-user_input = input("which item?")
-for item in check_list:
-      if user_input == item.category:
-          item
-get_item()
-
-
 #add
 def add():
     category = input("category: ")
