@@ -16,8 +16,7 @@ To install the app, use the following pip command:
 """ shell
 pip install -r requirements.txt
 """
-(Step by step instructions)
-1. 
+# Clone the repository
 
 
 ## User-guide
