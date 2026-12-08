@@ -17,13 +17,6 @@ class Habits:
 
 check_list = []
 
-#code for rewards for the complete items
-import rewards, random
-
-reward = random.choice(rewards.voucher_list)
-
-print(f"Congratulations!!! redeem your voucher now {reward}")
-
 #getting users habit(item)
 def get_item():
     if check_list == []:
