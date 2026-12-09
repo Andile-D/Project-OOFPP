@@ -2,11 +2,49 @@
 Habit Tracker
 """
 
-from prototype import habit_list, add_habit, get_habit, remove_habit, check_habit
+import json
+from pathlib import Path
+from prototype import habit_list, Habits, add_habit, get_habit, remove_habit, check_habit
 from Analysis import print_progress
+
+DATA_FILE = Path("habits.json")
+
+
+def save_habits():
+    data = {}
+
+    for name, habit in habit_list.items():
+        data[name] = {
+            "category": habit.category,
+            "frequency": habit.frequency,
+            "completed_dates": habit.completed_dates
+        }
+
+    with open(DATA_FILE, "w") as file:
+        json.dump(data, file, indent=4)
+
+
+def load_habits():
+    if not DATA_FILE.exists():
+        return
+
+    with open(DATA_FILE, "r") as file:
+        data = json.load(file)
+
+    for name, values in data.items():
+        habit = Habits(
+            values["category"],
+            name,
+            values["frequency"]
+        )
+        habit.completed_dates = values["completed_dates"]
+        habit.check = len(habit.completed_dates) > 0
+        habit_list[name] = habit
 
 
 def main():
+    load_habits()
+
     while True:
         print("\nHabit Tracker")
         print("1. Create habit")
@@ -24,7 +62,8 @@ def main():
             frequency = input("Daily or weekly: ").lower()
 
             if add_habit(category, habit, frequency):
-                print("Habit successfully added!")
+                save_habits()
+                print("Habit added!")
             else:
                 print("Habit could not be added.")
 
@@ -45,13 +84,15 @@ def main():
                 elif frequency:
                     print("Invalid frequency.")
 
-                print("Your habit has been updated!")
+                save_habits()
+                print("Habit edited!")
 
         elif choice == "3":
             habit_name = input("Enter the habit name: ")
 
             if remove_habit(habit_name):
-                print("Habit successfully deleted!")
+                save_habits()
+                print("Habit deleted!")
             else:
                 print("Habit not found.")
 
@@ -65,9 +106,10 @@ def main():
                 completed_date = None
 
             if check_habit(habit_name, completed_date):
+                save_habits()
                 print("Habit checked off!")
             else:
-                print("Habit not found.")
+                print("Habit not found or date is invalid.")
 
         elif choice == "5":
             habit_name = input("Enter the habit name: ")
@@ -79,7 +121,7 @@ def main():
                 print_progress(habit)
 
         elif choice == "6":
-            print("See you next time!")
+            print("Goodbye!")
             break
         else:
             print("Invalid option")
