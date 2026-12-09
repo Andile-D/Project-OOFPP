@@ -11,3 +11,14 @@ If the user enters an invalid option i.e. doesn't enter 'login' or 'signup' in t
 Analysis
 """
 After error, it stores the number. If more than 8, prints it out anyway.
+
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+habits.json
