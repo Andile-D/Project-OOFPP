@@ -24,7 +24,7 @@ def main():
             frequency = input("Daily or weekly: ").lower()
 
             if add_habit(category, habit, frequency):
-                print("Habit added!")
+                print("Habit successfully added!")
             else:
                 print("Habit could not be added.")
 
@@ -45,13 +45,13 @@ def main():
                 elif frequency:
                     print("Invalid frequency.")
 
-                print("Habit edited!")
+                print("Your habit has been updated!")
 
         elif choice == "3":
             habit_name = input("Enter the habit name: ")
 
             if remove_habit(habit_name):
-                print("Habit deleted!")
+                print("Habit successfully deleted!")
             else:
                 print("Habit not found.")
 
@@ -79,7 +79,7 @@ def main():
                 print_progress(habit)
 
         elif choice == "6":
-            print("Goodbye!")
+            print("See you next time!")
             break
         else:
             print("Invalid option")
