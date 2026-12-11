@@ -29,20 +29,20 @@ python3 -m venv venv
 source venv/bin/activate
 
 Windows:
-Shell
 
+Shell
 py -m venv venv
 venv\Scripts\activate
 
 3. Install the dependencies
-Shell
 
+Shell
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 
 5. Start the application
-Shell
 
+Shell
 python main.py
 Follow the prompts displayed in the terminal.
 
