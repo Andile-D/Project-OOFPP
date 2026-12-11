@@ -16,9 +16,11 @@ Git
 pip
 
 1. Clone the repository
+
 Shell
 git clone https://github.com/Andile-D/Project-OOFPP.git
 cd Project-OOFPP
+
 2. Create and activate a virtual environment
 Linux/macOS:
 
