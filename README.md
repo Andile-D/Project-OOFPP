@@ -21,6 +21,7 @@ Shell
 git clone https://github.com/Andile-D/Project-OOFPP.git
 cd Project-OOFPP
 
+
 2. Create and activate a virtual environment
 
 Linux/macOS:
@@ -35,13 +36,15 @@ Shell
 py -m venv venv
 venv\Scripts\activate
 
+
 3. Install the dependencies
 
 Shell
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 
-5. Start the application
+
+4. Start the application
 
 Shell
 python main.py
