@@ -30,16 +30,19 @@ source venv/bin/activate
 
 Windows:
 Shell
+
 py -m venv venv
 venv\Scripts\activate
 
 3. Install the dependencies
 Shell
+
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 
-4. Start the application
+5. Start the application
 Shell
+
 python main.py
 Follow the prompts displayed in the terminal.
 
